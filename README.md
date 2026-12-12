@@ -13,8 +13,6 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 🛠️ Technical Skills
 
-## ⚡ Technical Arsenal
-
 \<p align="center">   \<i>My technologies, tools and development ecosystem.\</i> \</p>
 
 \<table width="100%"> \<tr> \<td width="50%" align="center">
