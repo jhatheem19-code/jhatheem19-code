@@ -1,166 +1,80 @@
 <div align="center">
 
+<code>@jhatheem19-code</code>
+
 # Mohammed Hatheem
 ### Computer Science Student | Web Developer | AI Enthusiast
-*Building intelligent applications. Turning ideas into practical solutions.*
-
-**"Think. Build. Debug. Innovate."**
 
 <p>
-  <a href="https://mohammed-hatheem-j-new.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/hatheem-ah">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/jhatheem19-code">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=for-the-badge&logo=javascript&logoColor=FFD600" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-1A1A1A?style=for-the-badge&logo=react&logoColor=FFD600" alt="React" />
+  <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=FFD600" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-1A1A1A?style=for-the-badge&logo=nodedotjs&logoColor=FFD600" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-1A1A1A?style=for-the-badge&logo=mysql&logoColor=FFD600" alt="MySQL" />
 </p>
+
+<img src="https://img.shields.io/badge/CONTRIBUTIONS-12-FFD600?style=for-the-badge&labelColor=0A0A0A" alt="12 Contributions" />
 
 </div>
 
 ---
 
+### `01 / The city I built this year`
+
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="40%" valign="middle">
 
-### 👤 About Me
+**CONTRIBUTION CITY**
 
-I am a III Year B.Sc. Computer Science student passionate about building practical software solutions, developing modern web applications, and exploring Artificial Intelligence.
+# 12
+contributions in the last year
 
-Learning by building real-world projects.
-
-| Field | Details |
-| :--- | :--- |
-| **Name** | Mohammed Hatheem |
-| **Role** | Web Developer & AI Enthusiast |
-| **Education** | B.Sc. Computer Science (III Year) |
-| **Focus** | Full Stack Development, AI |
-| **Currently Building** | AI & Web Applications |
-| **Mindset** | Learn \| Build \| Improve \| Innovate |
+Current streak: **1 day**  
+Longest streak: **1 day**
 
 </td>
-<td width="33%" valign="top">
+<td width="60%" align="center" valign="middle">
 
-### 🧰 Technical Arsenal
+<img src="https://streak-stats.demolab.com/?user=jhatheem19-code&hide_border=true&background=0A0A0A&stroke=262626&ring=FFD600&fire=FFD600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD600&sideLabels=A3A3A3&dates=A3A3A3" width="100%" alt="Contribution Streak" />
+
+</td>
+</tr>
+</table>
+
+---
+
+### `02 / Profile Signal`
+
+| ⭐ Stars | 🔥 Contributions | 🔘 Commits | 🔀 PRs |
+| :---: | :---: | :---: | :---: |
+| **0** | **12** | **4** | **1** |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,react,html,css,nodejs&perline=3&theme=dark" alt="Frontend & Backend Stack" /><br><br>
-  <img src="https://skillicons.dev/icons?i=express,mysql,mongodb,vscode,git,github,postman&perline=3&theme=dark" alt="Database & Tools" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=FFD600&icon_color=FFD600&text_color=FFFFFF" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=FFD600&text_color=FFFFFF" height="165" alt="Top Languages" />
 </p>
 
-- **Frontend:** HTML5 · CSS3 · JavaScript · React.js
-- **Backend:** Python · Node.js · Express.js
-- **Database:** MySQL · MongoDB
-- **AI Ecosystem:** Gemini AI · Ollama · Groq
-- **Tools:** VS Code · Git & GitHub · Postman
-
-</td>
-<td width="33%" valign="top" align="center">
-
-### 📊 GitHub Statistics Scoreboard
-
-<img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Stats" />
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages" />
-
-<br>
-
-<img src="https://streak-stats.demolab.com/?user=jhatheem19-code&theme=tokyonight&hide_border=true" width="100%" alt="Contribution Streak" />
-
-</td>
-</tr>
-</table>
-
 ---
 
-## 🚀 Featured Projects
+### `03 / PROJECTS.LIST` `[ 5 projects ]`
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 1. Jarvis DevFlow
-**AI-Powered Software Engineering OS**
-- AI-assisted development workflow
-- Workflow automation focus
-- **Tech:** JavaScript
-
-</td>
-<td width="33%" valign="top">
-
-### 2. AI StudyBuddy
-**Intelligent Learning Assistant**
-- Learning support and study assistance
-- Designed to support students
-- **Tech:** JavaScript
-
-</td>
-<td width="33%" valign="top">
-
-### 3. AI FitTrack
-**Fitness Management Platform**
-- Fitness tracking and management
-- Workout management focus
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 4. Developer Portfolio
-**Personal Showcase Platform**
-- Showcases skills, projects, and development journey
-- **Live Website:** [Visit Portfolio](https://mohammed-hatheem-j-new.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 5. AI FAQ
-**AI-Powered FAQ Assistant**
-- AI-powered FAQ project
-- Quick, structured question-and-answer support
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="65%" valign="top">
-
-### ⚙️ Developer Workflow
-
-`💡 Understand the Problem` ➔ `📐 Plan the Architecture` ➔ `🖥️ Design the Interface` ➔ `</> Develop the Application` ➔ `✅ Test & Debug` ➔ `🚀 Optimize & Improve` ➔ `☁️ Deploy & Maintain`
-
-</td>
-<td width="35%" valign="top">
-
-### 🎯 Current Direction
-
-- ✅ Advancing Full Stack Development
-- ✅ Exploring AI-powered Software Architecture
-- ✅ Building Practical AI Applications
-- ✅ Improving Problem-Solving Skills
-- ✅ Exploring Innovative Technology Solutions
-
-</td>
-</tr>
-</table>
+| Project | Description | Link |
+| :--- | :--- | :---: |
+| 🟡 **jarvis-devflow** | AI-powered software engineering workflow platform. | [↗](https://github.com/jhatheem19-code) |
+| 🟡 **ai-studybuddy** | AI-powered learning assistant designed to support students. | [↗](https://github.com/jhatheem19-code) |
+| 🟡 **ai-fittrack** | Fitness tracking and management application. | [↗](https://github.com/jhatheem19-code) |
+| 🟡 **developer-portfolio** | Personal portfolio showcasing skills and projects. | [↗](https://mohammed-hatheem-j-new.vercel.app) |
+| 🟡 **ai-faq** | AI-powered FAQ project. | [↗](https://github.com/jhatheem19-code) |
 
 ---
 
 <p align="center">
-  <a href="mailto:hatheemj.dev@gmail.com">hatheemj.dev@gmail.com</a> &nbsp;|&nbsp;
-  <a href="https://mohammed-hatheem-j-new.vercel.app">mohammed-hatheem-j-new.vercel.app</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/hatheem-ah">linkedin.com/in/hatheem-ah</a> &nbsp;|&nbsp;
-  <a href="https://github.com/jhatheem19-code">github.com/jhatheem19-code</a>
+  <a href="https://github.com/jhatheem19-code">
+    <img src="https://img.shields.io/badge/GitHub-%40jhatheem19--code-FFD600?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1A1A" alt="GitHub @jhatheem19-code" />
+  </a>
   <br><br>
-  <b>ENGINEERING IDEAS INTO REALITY. &lt;/&gt;</b>
+  <a href="https://github.com/jhatheem19-code">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://mohammed-hatheem-j-new.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/hatheem-ah">LinkedIn</a>
 </p>
