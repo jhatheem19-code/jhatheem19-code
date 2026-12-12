@@ -24,6 +24,8 @@
 </table>
 </p>
 
+---
+
 **02. Projects**
 
 | No. | Repository | Description | Link |
@@ -34,13 +36,9 @@
 | **04** | **developer-portfolio** | Personal portfolio showcasing skills, projects, and development work. | [Live](https://mohammed-hatheem-j-new.vercel.app) |
 | **05** | **ai-faq** | AI-powered FAQ project for structured question answering. | [View](https://github.com/jhatheem19-code) |
 
- **03. Developer Workflow**
- 
-   💡        📐        🖥️        </>        ✅        🚀        ☁️
-Understand → Plan the → Design the → Develop the → Test & → Optimize & → Deploy &
-the Problem Architecture Interface Application   Debug    Improve     Maintain
+---
 
-**04. GitHub Metrics**
+**03. GitHub Metrics**
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E6EDF3" width="49%" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E6EDF3" width="49%" alt="Top Languages" /></p>
 
