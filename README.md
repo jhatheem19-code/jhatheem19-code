@@ -11,58 +11,51 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - 🌱 Learning by building real-world projects
 - 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
 
+<h2 align="center">⚡ DEVELOPER COMMAND CENTER</h2>
 
-# ⚡ DEVELOPER COMMAND CENTER
+<p align="center">
+  <b>TECHNOLOGY STACK • DEVELOPMENT ECOSYSTEM</b><br>
+  Turning ideas into functional digital experiences.
+</p>
 
-\<p align="center">   \<b>TECHNOLOGY STACK • DEVELOPMENT ECOSYSTEM\</b>\<br/>   Turning ideas into functional digital experiences. \</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
----
+<h3>01 / FRONTEND</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark">
+<br><b>HTML · CSS · JavaScript · React</b>
 
-\<table>
-\<tr>
-\<td width="50%" align="center">
+</td>
+<td align="center" width="50%">
 
-**01 / FRONTEND ENGINEERING**
+<h3>02 / BACKEND</h3>
+<img src="https://skillicons.dev/icons?i=python,nodejs,express&theme=dark">
+<br><b>Python · Node.js · Express.js</b>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
-`HTML5` `CSS3` `JavaScript` `React`
+<h3>03 / DATABASE</h3>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark">
+<br><b>MySQL · MongoDB</b>
 
-\</td>
-\<td width="50%" align="center">
+</td>
+<td align="center" width="50%">
 
-**02 / BACKEND ENGINEERING**
+<h3>04 / DEVELOPER TOOLS</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark">
+<br><b>Git · GitHub · VS Code</b>
 
-\<img src="[https://skillicons.dev/icons?i=python,nodejs,express&theme=dark](https://skillicons.dev/icons?i=python,nodejs,express\&theme=dark)" />
+</td>
+</tr>
+</table>
 
-`Python` `Node.js` `Express.js`
-
-\</td> \</tr> \<tr> \<td width="50%" align="center">
-
-**03 / DATABASE SYSTEMS**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" />
-
-`MySQL` `MongoDB`
-
-\</td>
-\<td width="50%" align="center">
-
-**04 / DEVELOPER TOOLS**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
-
-`Git` `GitHub` `VS Code`
-
-\</td>
-\</tr>
-\</table>
-
----
-
-\<p align="center">
-&#x20; \<b>BUILD WITH PURPOSE • ENGINEER WITH PASSION\</b>
-\</p>
+<p align="center">
+  <b>BUILD WITH PURPOSE • ENGINEER WITH PASSION</b>
+</p>
 
 ## 📌 Featured Projects
 
