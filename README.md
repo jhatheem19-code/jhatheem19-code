@@ -13,6 +13,8 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 🛠️ Technical Skills
 
+## ⚡ Technical Arsenal
+
 \<p align="center">   \<i>My technologies, tools and development ecosystem.\</i> \</p>
 
 \<table width="100%"> \<tr> \<td width="50%" align="center">
@@ -23,8 +25,7 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 \<sub>Web Interface & UI Development\</sub>
 
-\</td>
-\<td width="50%" align="center">
+\</td> \<td width="50%" align="center">
 
 ### ⚙️ BACKEND
 
@@ -32,7 +33,10 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 \<sub>Server-side Development\</sub>
 
-\</td> \</tr> \<tr> \<td width="50%" align="center">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center">
 
 ### 🗄️ DATABASE
 
@@ -40,8 +44,7 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 \<sub>Data Management & Storage\</sub>
 
-\</td>
-\<td width="50%" align="center">
+\</td> \<td width="50%" align="center">
 
 ### 🛠️ TOOLS
 
