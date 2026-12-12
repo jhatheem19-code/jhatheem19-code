@@ -13,28 +13,49 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 🛠️ Technical Skills
 
-**Frontend**
+\<p align="center">   \<i>My technologies, tools and development ecosystem.\</i> \</p>
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
+\<table width="100%"> \<tr> \<td width="50%" align="center">
 
-**Backend**
+### 🖥️ FRONTEND
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" />
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
+
+\<sub>Web Interface & UI Development\</sub>
+
+\</td>
+\<td width="50%" align="center">
+
+### ⚙️ BACKEND
+
+\<img src="[https://skillicons.dev/icons?i=python,nodejs,express&theme=dark](https://skillicons.dev/icons?i=python,nodejs,express\&theme=dark)" />
+
+\<sub>Server-side Development\</sub>
+
+\</td> \</tr> \<tr> \<td width="50%" align="center">
+
+### 🗄️ DATABASE
+
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" />
+
+\<sub>Data Management & Storage\</sub>
+
+\</td>
+\<td width="50%" align="center">
+
+### 🛠️ TOOLS
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
+
+\<sub>Development & Version Control\</sub>
+
+\</td>
+\</tr>
+\</table>
+
+\<p align="center">
+&#x20; \<b>DESIGN. DEVELOP. INNOVATE.\</b>
 \</p>
-
-**Database**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
-\</p>
-
-**Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
-
 
 ## 📌 Featured Projects
 
