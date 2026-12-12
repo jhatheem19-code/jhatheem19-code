@@ -11,53 +11,56 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - 🌱 Learning by building real-world projects
 - 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
 
+
 ## ⚡ DEVELOPER TOOLKIT
 
-\<p align="center">   \<b>MY TECHNOLOGY ECOSYSTEM\</b>\<br/>   Building projects with modern development tools and technologies. \</p>
+<p align="center">
+  <b>MY TECHNOLOGY ECOSYSTEM</b><br/>
+  Building projects with modern development tools and technologies.
+</p>
 
-\<table> \<tr> \<td width="50%" align="center">
+<table>
+<tr>
+<td width="50%" align="center">
 
 ### 🖥️ FRONTEND
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
 
 **HTML · CSS · JavaScript · React**
 
-\</td> \<td width="50%" align="center">
+</td>
+<td width="50%" align="center">
 
 ### ⚙️ BACKEND
 
-\<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,express" />
 
 **Python · Node.js · Express.js**
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" align="center">
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 
 ### 🗄️ DATABASE
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 
 **MySQL · MongoDB**
 
-\</td> \<td width="50%" align="center">
+</td>
+<td width="50%" align="center">
 
 ### 🛠️ TOOLS
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 **Git · GitHub · VS Code**
 
-\</td>
-\</tr>
-\</table>
-
-\<p align="center">
-&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━\</b>\<br/>
-&#x20; DESIGN • DEVELOP • INNOVATE
-\</p>
+</td>
+</tr>
+</table>
 
 ## 📌 Featured Projects
 
