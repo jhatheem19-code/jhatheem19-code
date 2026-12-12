@@ -24,8 +24,6 @@
 </table>
 </p>
 
----
-
 **02. Projects**
 
 | No. | Repository | Description | Link |
@@ -36,13 +34,11 @@
 | **04** | **developer-portfolio** | Personal portfolio showcasing skills, projects, and development work. | [Live](https://mohammed-hatheem-j-new.vercel.app) |
 | **05** | **ai-faq** | AI-powered FAQ project for structured question answering. | [View](https://github.com/jhatheem19-code) |
 
----
-
-**03. Developer Workflow**
-
-<p align="center">
-  <img src="./assets/developer-workflow.png" width="100%" alt="Developer Workflow" />
-</p>
+ **03. Developer Workflow**
+ 
+   💡        📐        🖥️        </>        ✅        🚀        ☁️
+Understand → Plan the → Design the → Develop the → Test & → Optimize & → Deploy &
+the Problem Architecture Interface Application   Debug    Improve     Maintain
 
 **04. GitHub Metrics**
 
