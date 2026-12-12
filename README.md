@@ -11,48 +11,17 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - 🌱 Learning by building real-world projects
 - 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
 
-## ⚡ TECHNICAL SKILLS
+## 🛠️ Technical Skills
 
-\<p align="center">   \<b>MY DEVELOPMENT TOOLKIT\</b>\<br/>   \<sub>Technologies I use to design, build and manage applications.\</sub> \</p>
+\<p align="center">   \<strong>Frontend Development\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
 
-\<table width="100%"> \<tr> \<td width="50%" align="center">
+\<p align="center">   \<strong>Backend Development\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" /> \</p>
 
-### 🌐 FRONTEND DEVELOPMENT
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
-
-\<sub>HTML • CSS • JavaScript • React\</sub>
-
-\</td> \<td width="50%" align="center">
-
-### ⚙️ BACKEND DEVELOPMENT
-
-\<img src="[https://skillicons.dev/icons?i=python,nodejs,express&theme=dark](https://skillicons.dev/icons?i=python,nodejs,express\&theme=dark)" />
-
-\<sub>Python • Node.js • Express.js\</sub>
-
-\</td> \</tr> \<tr> \<td width="50%" align="center">
-
-### 🗄️ DATABASE MANAGEMENT
-
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" />
-
-\<sub>MySQL • MongoDB\</sub>
-
-\</td> \<td width="50%" align="center">
-
-### 🛠️ DEVELOPER TOOLS
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
-
-\<sub>Git • GitHub • VS Code\</sub>
-
-\</td>
-\</tr>
-\</table>
+\<p align="center">   \<strong>Database & Storage\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
 
 \<p align="center">
-&#x20; \<b>BUILDING • LEARNING • INNOVATING\</b>
+&#x20; \<strong>Tools & Platforms\</strong>\<br/>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
 \</p>
 
 ## 📌 Featured Projects
