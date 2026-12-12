@@ -13,11 +13,17 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 🛠️ Technical Skills
 
-\<p align="center">   \<strong>Frontend Development\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
+\<p align="center">   
+\<strong>Frontend Development\</strong>\<br/>\<br/>   
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
 
-\<p align="center">   \<strong>Backend Development\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" /> \</p>
+\<p align="center">   
+\<strong>Backend Development\</strong>\<br/>\<br/>   
+\<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" /> \</p>
 
-\<p align="center">   \<strong>Database & Storage\</strong>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
+\<p align="center">   
+\<strong>Database & Storage\</strong>\<br/>\<br/>   
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
 
 \<p align="center">
 &#x20; \<strong>Tools & Platforms\</strong>\<br/>\<br/>
