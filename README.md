@@ -6,19 +6,27 @@
 
 ---
 
-**01. Technical Stack**
+### `01` — Technical Stack
 
-| Layer | Technologies | Tools & Focus |
-| :--- | :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="30" alt="Frontend" /> | HTML5 · CSS3 · JavaScript · React.js |
-| **Backend** | <img src="https://skillicons.dev/icons?i=py,nodejs,express,fastapi&theme=dark" height="30" alt="Backend" /> | Python · Node.js · Express.js · FastAPI |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" height="30" alt="Databases" /> | MySQL · MongoDB |
-| **AI Stack** | `Gemini AI` · `Ollama` · `Groq` | LLM Integration · Local Inference · Fast APIs |
-| **Dev Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" height="30" alt="Developer Tools" /> | Git · GitHub · VS Code · Postman |
+<p align="center">
+<table>
+<tr>
+<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=html,css,js,react&perline=2&theme=dark" height="52" alt="Frontend" /><br><sub><b>Frontend</b><br>HTML5 · CSS3<br>JavaScript · React</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=py,nodejs,express,fastapi&perline=2&theme=dark" height="52" alt="Backend" /><br><sub><b>Backend</b><br>Python · Node.js<br>Express · FastAPI</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2&theme=dark" height="52" alt="Databases" /><br><sub><b>Databases</b><br>MySQL<br>MongoDB</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=ai&perline=1&theme=dark" height="52" alt="AI Stack" /><br><sub><b>AI Stack</b><br>Gemini AI<br>Ollama · Groq</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=2&theme=dark" height="52" alt="Dev Tools" /><br><sub><b>Dev Tools</b><br>Git · GitHub<br>VS Code · Postman</sub></td>
+</tr>
+</table>
+</p>
 
 ---
 
-**02. Projects**
+### `02` — Projects
 
 | No. | Repository | Description | Link |
 | :---: | :--- | :--- | :---: |
@@ -30,13 +38,31 @@
 
 ---
 
-**03. Engineering Workflow**
+### `03` — Developer Workflow
 
-`01 Understand` — `02 Architect` — `03 Interface` — `04 Build` — `05 Test & Debug` — `06 Optimize` — `07 Deploy`
+<p align="center">
+<table>
+<tr>
+<td align="center" valign="top">💡<br><sub><b>Understand</b><br>the Problem</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top">📐<br><sub><b>Plan the</b><br>Architecture</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top">🖥️<br><sub><b>Design the</b><br>Interface</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top"><code>&lt;/&gt;</code><br><sub><b>Develop the</b><br>Application</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top">✅<br><sub><b>Test &amp;</b><br>Debug</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top">🚀<br><sub><b>Optimize &amp;</b><br>Improve</sub></td>
+<td align="center" valign="middle"><b>→</b></td>
+<td align="center" valign="top">☁️<br><sub><b>Deploy &amp;</b><br>Maintain</sub></td>
+</tr>
+</table>
+</p>
 
 ---
 
-**04. GitHub Metrics**
+### `04` — GitHub Metrics
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E6EDF3" width="49%" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E6EDF3" width="49%" alt="Top Languages" /></p>
 
