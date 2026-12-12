@@ -6,7 +6,7 @@
 
 ---
 
-** 01. Technical Stack **
+**01. Technical Stack**
 
 | Layer | Technologies | Tools & Focus |
 | :--- | :--- | :--- |
@@ -18,7 +18,7 @@
 
 ---
 
-** 02. Projects **
+**02. Projects**
 
 | No. | Repository | Description | Link |
 | :---: | :--- | :--- | :---: |
@@ -30,13 +30,13 @@
 
 ---
 
-** 03. Engineering Workflow **
+**03. Engineering Workflow**
 
 `01 Understand` — `02 Architect` — `03 Interface` — `04 Build` — `05 Test & Debug` — `06 Optimize` — `07 Deploy`
 
 ---
 
-** 04. GitHub Metrics **
+**04. GitHub Metrics**
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E6EDF3" width="49%" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E6EDF3" width="49%" alt="Top Languages" /></p>
 
