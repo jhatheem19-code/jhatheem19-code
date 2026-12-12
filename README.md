@@ -13,10 +13,6 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 🛠️ Technical Skills
 
-\<p align="center">   \<i>My technologies, tools and development ecosystem.\</i> \</p>
-
-\<table width="100%"> \<tr> \<td width="50%" align="center">
-
 ### 🖥️ FRONTEND
 
 \<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
