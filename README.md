@@ -24,18 +24,54 @@
 
 ### `01 / Technical Stack`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=38BDF8" height="30" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=38BDF8" height="30" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-161B22?style=for-the-badge&logo=html5&logoColor=38BDF8" height="30" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-161B22?style=for-the-badge&logo=css3&logoColor=38BDF8" height="30" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=38BDF8" height="30" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8" height="30" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-161B22?style=for-the-badge&logo=express&logoColor=38BDF8" height="30" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=38BDF8" height="30" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-161B22?style=for-the-badge&logo=mongodb&logoColor=38BDF8" height="30" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-161B22?style=for-the-badge&logo=git&logoColor=38BDF8" height="30" alt="Git and GitHub" />
-</p>
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+#### `FRONTEND`
+<img src="https://skillicons.dev/icons?i=html,css,js,react&perline=4&theme=dark" height="44" alt="Frontend Icons" />
+<br><br>
+<sub>HTML5 · CSS3 · JavaScript · React.js</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+#### `BACKEND`
+<img src="https://skillicons.dev/icons?i=py,nodejs,express,fastapi&perline=4&theme=dark" height="44" alt="Backend Icons" />
+<br><br>
+<sub>Python · Node.js · Express.js · FastAPI</sub>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+#### `DATABASES`
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2&theme=dark" height="44" alt="Database Icons" />
+<br><br>
+<sub>MySQL · MongoDB</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+#### `AI ECOSYSTEM`
+<img src="https://img.shields.io/badge/Gemini%20AI-161B22?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" height="28" alt="Gemini AI" />
+<img src="https://img.shields.io/badge/Ollama-161B22?style=for-the-badge&logo=ollama&logoColor=38BDF8" height="28" alt="Ollama" />
+<img src="https://img.shields.io/badge/Groq-161B22?style=for-the-badge&logoColor=38BDF8" height="28" alt="Groq" />
+<br><br>
+<sub>LLM Integration · Local Inference · Fast APIs</sub>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+#### `DEVELOPER TOOLS`
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=4&theme=dark" height="44" alt="Developer Tools Icons" />
+<br><br>
+<sub>Git · GitHub · VS Code · Postman</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
