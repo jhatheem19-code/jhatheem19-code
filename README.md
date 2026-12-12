@@ -12,55 +12,57 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
 
 
-## ⚡ DEVELOPER TOOLKIT
+# ⚡ DEVELOPER COMMAND CENTER
 
-<p align="center">
-  <b>MY TECHNOLOGY ECOSYSTEM</b><br/>
-  Building projects with modern development tools and technologies.
-</p>
+\<p align="center">   \<b>TECHNOLOGY STACK • DEVELOPMENT ECOSYSTEM\</b>\<br/>   Turning ideas into functional digital experiences. \</p>
 
-<table>
-<tr>
-<td width="50%" align="center">
+---
 
-### 🖥️ FRONTEND
+\<table>
+\<tr>
+\<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+**01 / FRONTEND ENGINEERING**
 
-**HTML · CSS · JavaScript · React**
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)" />
 
-</td>
-<td width="50%" align="center">
+`HTML5` `CSS3` `JavaScript` `React`
 
-### ⚙️ BACKEND
+\</td>
+\<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,express" />
+**02 / BACKEND ENGINEERING**
 
-**Python · Node.js · Express.js**
+\<img src="[https://skillicons.dev/icons?i=python,nodejs,express&theme=dark](https://skillicons.dev/icons?i=python,nodejs,express\&theme=dark)" />
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
+`Python` `Node.js` `Express.js`
 
-### 🗄️ DATABASE
+\</td> \</tr> \<tr> \<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+**03 / DATABASE SYSTEMS**
 
-**MySQL · MongoDB**
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb\&theme=dark)" />
 
-</td>
-<td width="50%" align="center">
+`MySQL` `MongoDB`
 
-### 🛠️ TOOLS
+\</td>
+\<td width="50%" align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+**04 / DEVELOPER TOOLS**
 
-**Git · GitHub · VS Code**
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
 
-</td>
-</tr>
-</table>
+`Git` `GitHub` `VS Code`
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+\<p align="center">
+&#x20; \<b>BUILD WITH PURPOSE • ENGINEER WITH PASSION\</b>
+\</p>
 
 ## 📌 Featured Projects
 
