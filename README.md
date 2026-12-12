@@ -31,9 +31,6 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - Portfolio: https://mohammed-hatheem-j-new.vercel.app
 - LinkedIn: https://linkedin.com/in/hatheem-ah
 
----
-
-*Building, Learning and Innovating through Technology.*
 
 ## 📊 GitHub Statistics
 
