@@ -38,27 +38,17 @@
 
 ---
 
-### `03` — Developer Workflow
+### `03` — Delivery Pipeline
 
-<p align="center">
-<table>
-<tr>
-<td align="center" valign="top">💡<br><sub><b>Understand</b><br>the Problem</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top">📐<br><sub><b>Plan the</b><br>Architecture</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top">🖥️<br><sub><b>Design the</b><br>Interface</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top"><code>&lt;/&gt;</code><br><sub><b>Develop the</b><br>Application</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top">✅<br><sub><b>Test &amp;</b><br>Debug</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top">🚀<br><sub><b>Optimize &amp;</b><br>Improve</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top">☁️<br><sub><b>Deploy &amp;</b><br>Maintain</sub></td>
-</tr>
-</table>
-</p>
+| Step | Phase | Focus | Output |
+| :---: | :--- | :--- | :--- |
+| `01` | **Scope** | Break down user problem, constraints, and edge cases | Clear spec |
+| `02` | **System Design** | Define data schema, API routes, and component boundaries | Architecture plan |
+| `03` | **UI Wireframe** | Structure responsive layouts and interactive states | Component flow |
+| `04` | **Implementation** | Write modular frontend, backend, and AI integration code | Working build |
+| `05` | **Verification** | Reproduce bugs, validate API payloads, and test edge cases | Verified release |
+| `06` | **Refinement** | Trim bottlenecks, clean dead code, and tighten UX | Tuned app |
+| `07` | **Release** | Ship to production and monitor live behavior | Live deployment |
 
 ---
 
