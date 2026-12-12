@@ -20,10 +20,37 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 
 ## 📌 Featured Projects
 
-- **Jarvis DevFlow** – AI-powered software engineering workflow platform.
-- **AI StudyBuddy** – AI-powered learning assistant.
-- **AI FitTrack** – Fitness tracking and management application.
-- **Developer Portfolio** – Personal portfolio website.
+1. Jarvis DevFlow
+
+AI-powered software engineering workflow platform.
+
+Focus: AI-assisted software development and workflow automation.
+
+Tech: JavaScript
+
+2. AI StudyBuddy
+
+AI-powered learning assistant designed to support students.
+
+Focus: Learning support and study assistance.
+
+Tech: JavaScript
+
+3. AI FitTrack
+
+Fitness tracking and management application.
+
+Focus: Fitness and workout management.
+
+4. Developer Portfolio
+
+Personal portfolio showcasing my skills, projects, and development journey.
+
+Live Website: Visit Portfolio
+
+5. AI FAQ
+
+AI-powered FAQ project.
 
 ## 🌐 Connect With Me
 
