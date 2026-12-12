@@ -11,15 +11,15 @@
 <p align="center">
 <table>
 <tr>
-<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=html,css,js,react&perline=2&theme=dark" height="52" alt="Frontend" /><br><sub><b>Frontend</b><br>HTML5 · CSS3<br>JavaScript · React</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=py,nodejs,express,fastapi&perline=2&theme=dark" height="52" alt="Backend" /><br><sub><b>Backend</b><br>Python · Node.js<br>Express · FastAPI</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2&theme=dark" height="52" alt="Databases" /><br><sub><b>Databases</b><br>MySQL<br>MongoDB</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=ai&perline=1&theme=dark" height="52" alt="AI Stack" /><br><sub><b>AI Stack</b><br>Gemini AI<br>Ollama · Groq</sub></td>
-<td align="center" valign="middle"><b>→</b></td>
-<td align="center" valign="top"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=2&theme=dark" height="52" alt="Dev Tools" /><br><sub><b>Dev Tools</b><br>Git · GitHub<br>VS Code · Postman</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,react&perline=4&theme=dark" height="24" alt="Frontend" /><br><sub><b>Frontend</b><br>HTML · CSS · JS · React</sub></td>
+<td align="center" valign="middle"><sub>→</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=py,nodejs,express,fastapi&perline=4&theme=dark" height="24" alt="Backend" /><br><sub><b>Backend</b><br>Python · Node · Express · FastAPI</sub></td>
+<td align="center" valign="middle"><sub>→</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2&theme=dark" height="24" alt="Databases" /><br><sub><b>Databases</b><br>MySQL · MongoDB</sub></td>
+<td align="center" valign="middle"><sub>→</sub></td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/LLM-161B22?style=flat-square&color=10B981" height="22" alt="AI Stack" /><br><sub><b>AI Stack</b><br>Gemini · Ollama · Groq</sub></td>
+<td align="center" valign="middle"><sub>→</sub></td>
+<td align="center" valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=4&theme=dark" height="24" alt="Dev Tools" /><br><sub><b>Dev Tools</b><br>Git · GitHub · VS Code · Postman</sub></td>
 </tr>
 </table>
 </p>
