@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mohammed Hatheem 👋
 
-<!--
-**jhatheem19-code/jhatheem19-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Web Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a III Year B.Sc. Computer Science student passionate about building practical software solutions, developing modern web applications, and exploring Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 B.Sc. Computer Science Student
+- 💻 Interested in Full Stack Development
+- 🤖 Exploring AI and Emerging Technologies
+- 🌱 Learning by building real-world projects
+- 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
+
+## 🛠️ Technical Skills
+- **Frontend:** HTML, CSS, JavaScript, React.js
+- **Backend:** Python, Node.js, Express.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+- **AI:** Generative AI, AI Integration
+
+## 📌 Featured Projects
+
+- **Jarvis DevFlow** – AI-powered software engineering workflow platform.
+- **AI StudyBuddy** – AI-powered learning assistant.
+- **AI FitTrack** – Fitness tracking and management application.
+- **Developer Portfolio** – Personal portfolio website.
+
+## 🌐 Connect With Me
+
+- GitHub: https://github.com/jhatheem19-code
+- Portfolio: https://mohammed-hatheem-j-new.vercel.app
+- LinkedIn: https://linkedin.com/in/hatheem-ah
+
+---
+
+*Building, Learning and Innovating through Technology.*
