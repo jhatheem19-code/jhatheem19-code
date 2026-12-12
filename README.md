@@ -30,27 +30,19 @@
 
 | No. | Repository | Description | Link |
 | :---: | :--- | :--- | :---: |
-| `01` | **jarvis-devflow** | AI-powered software engineering workflow platform. | [View](https://github.com/jhatheem19-code) |
-| `02` | **ai-studybuddy** | AI-powered learning assistant designed to support students. | [View](https://github.com/jhatheem19-code) |
-| `03` | **ai-fittrack** | Fitness tracking and workout management application. | [View](https://github.com/jhatheem19-code) |
-| `04` | **developer-portfolio** | Personal portfolio showcasing skills, projects, and development work. | [Live](https://mohammed-hatheem-j-new.vercel.app) |
-| `05` | **ai-faq** | AI-powered FAQ project for structured question answering. | [View](https://github.com/jhatheem19-code) |
+| **01** | **jarvis-devflow** | AI-powered software engineering workflow platform. | [View](https://github.com/jhatheem19-code) |
+| **02** | **ai-studybuddy** | AI-powered learning assistant designed to support students. | [View](https://github.com/jhatheem19-code) |
+| **03** | **ai-fittrack** | Fitness tracking and workout management application. | [View](https://github.com/jhatheem19-code) |
+| **04** | **developer-portfolio** | Personal portfolio showcasing skills, projects, and development work. | [Live](https://mohammed-hatheem-j-new.vercel.app) |
+| **05** | **ai-faq** | AI-powered FAQ project for structured question answering. | [View](https://github.com/jhatheem19-code) |
 
 ---
 
 **03. Developer Workflow**
 
-```text
-01  Understand the Problem
-    └─▶ 02  Plan the Architecture
-            └─▶ 03  Design the Interface
-                    └─▶ 04  Develop the Application
-                            └─▶ 05  Test & Debug
-                                    └─▶ 06  Optimize & Improve
-                                            └─▶ 07  Deploy & Maintain
-```
-
----
+<p align="center">
+  <img src="./assets/developer-workflow.png" width="100%" alt="Developer Workflow" />
+</p>
 
 **04. GitHub Metrics**
 
