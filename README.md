@@ -40,25 +40,15 @@
 
 ### `03` — Developer Workflow
 
-<p align="center">
-<table>
-<tr>
-<td align="center" valign="middle">💡<br><sub><b>Understand</b><br>the Problem</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle">📐<br><sub><b>Plan the</b><br>Architecture</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle">🖥️<br><sub><b>Design the</b><br>Interface</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle"><code>&lt;/&gt;</code><br><sub><b>Develop the</b><br>Application</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle">✅<br><sub><b>Test &amp;</b><br>Debug</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle">🚀<br><sub><b>Optimize &amp;</b><br>Improve</sub></td>
-<td align="center" valign="middle"><sub>→</sub></td>
-<td align="center" valign="middle">☁️<br><sub><b>Deploy &amp;</b><br>Maintain</sub></td>
-</tr>
-</table>
-</p>
+```text
+01  Understand the Problem
+    └─▶ 02  Plan the Architecture
+            └─▶ 03  Design the Interface
+                    └─▶ 04  Develop the Application
+                            └─▶ 05  Test & Debug
+                                    └─▶ 06  Optimize & Improve
+                                            └─▶ 07  Deploy & Maintain
+```
 
 ---
 
