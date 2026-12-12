@@ -34,3 +34,16 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 ---
 
 *Building, Learning and Innovating through Technology.*
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=jhatheem19-code&theme=tokyonight&hide_border=true" />
+</p>
