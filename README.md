@@ -11,23 +11,52 @@ I'm a III Year B.Sc. Computer Science student passionate about building practica
 - 🌱 Learning by building real-world projects
 - 🎯 Aspiring Web Developer × AI Creator × Technology Innovator
 
-## 🛠️ Technical Skills
+## ⚡ DEVELOPER TOOLKIT
 
-\<p align="center">   
-\<strong>Frontend Development\</strong>\<br/>\<br/>   
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
+\<p align="center">   \<b>MY TECHNOLOGY ECOSYSTEM\</b>\<br/>   Building projects with modern development tools and technologies. \</p>
 
-\<p align="center">   
-\<strong>Backend Development\</strong>\<br/>\<br/>   
-\<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" /> \</p>
+\<table> \<tr> \<td width="50%" align="center">
 
-\<p align="center">   
-\<strong>Database & Storage\</strong>\<br/>\<br/>   
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
+### 🖥️ FRONTEND
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+
+**HTML · CSS · JavaScript · React**
+
+\</td> \<td width="50%" align="center">
+
+### ⚙️ BACKEND
+
+\<img src="[https://skillicons.dev/icons?i=python,nodejs,express](https://skillicons.dev/icons?i=python,nodejs,express)" />
+
+**Python · Node.js · Express.js**
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center">
+
+### 🗄️ DATABASE
+
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
+
+**MySQL · MongoDB**
+
+\</td> \<td width="50%" align="center">
+
+### 🛠️ TOOLS
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+
+**Git · GitHub · VS Code**
+
+\</td>
+\</tr>
+\</table>
 
 \<p align="center">
-&#x20; \<strong>Tools & Platforms\</strong>\<br/>\<br/>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+&#x20; \<b>━━━━━━━━━━━━━━━━━━━━━━━━\</b>\<br/>
+&#x20; DESIGN • DEVELOP • INNOVATE
 \</p>
 
 ## 📌 Featured Projects
