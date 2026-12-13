@@ -61,5 +61,3 @@
 ---
 
 <p align="center"><a href="https://github.com/jhatheem19-code">GitHub (@jhatheem19-code)</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/hatheem-ah">LinkedIn (hatheem-ah)</a> &nbsp;|&nbsp; <a href="https://mohammed-hatheem-j-new.vercel.app">Portfolio</a></p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:0D1117&height=60&section=footer&text=Think.%20Build.%20Debug.%20Innovate.&fontSize=15&fontColor=10B981&animation=fadeIn&fontAlignY=55" width="100%" alt="Footer" /></p>
