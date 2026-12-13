@@ -38,7 +38,21 @@
 
 ---
 
-**03. GitHub Metrics**
+**03. Developer Workflow**
+
+| Step | Stage | Focus |
+| :---: | :--- | :--- |
+| **01** | **Understand the Problem** | Clarify requirements, constraints, and edge cases |
+| **02** | **Plan the Architecture** | Define data schema, API routes, and module structure |
+| **03** | **Design the Interface** | Organize responsive layouts and UI states |
+| **04** | **Develop the Application** | Build modular frontend, backend, and AI integrations |
+| **05** | **Test & Debug** | Validate payloads, test edge cases, and fix root causes |
+| **06** | **Optimize & Improve** | Remove bottlenecks, simplify code, and polish UX |
+| **07** | **Deploy & Maintain** | Ship live and keep the build reliable |
+
+---
+
+**04. GitHub Metrics**
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api?username=jhatheem19-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=E6EDF3" width="49%" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhatheem19-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=E6EDF3" width="49%" alt="Top Languages" /></p>
 
